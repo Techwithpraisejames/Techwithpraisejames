@@ -1,42 +1,44 @@
-
 # Hi, I'm Praise James
 
-**AI/ML Technical Writer | Developer Relations | Python & AI Builder**
+**Developer Advocate · AI Engineer · Technical Writer**
 
-I write about AI systems, then get hands-on with the tools and frameworks behind them.
+I build AI applications and teach developers how the systems behind them work. My work brings together hands-on engineering, technical storytelling, and developer education.
 
-My work covers LLMs, retrieval-augmented generation (RAG), AI agents, machine learning, APIs, and developer tooling. I combine technical research, practical experiments, and storytelling to create content developers can build with.
+I focus on AI infrastructure, large language models, retrieval-augmented generation (RAG), AI agents, and developer tools. I explore these systems through practical implementations, experiments, technical articles, and video tutorials.
 
-## Tech Stack
+[Portfolio](https://techwithpraisejames.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/praise-james-608b91284) · [YouTube](https://www.youtube.com/@techwithpraisejames)
 
-**Languages:** Python, SQL
+## Featured projects
 
-**Tools & Frameworks:** Docker, Git, GitHub, Linux, REST APIs
+| Project | What it demonstrates |
+| --- | --- |
+| [AI From Scratch](https://github.com/Techwithpraisejames/ai-from-scratch) | An ongoing AI engineering course with Python implementations, experiments, and exercises. [Course website](https://ai-from-scratch-for-beginners.vercel.app/) |
+| [Local RAG App](https://github.com/Techwithpraisejames/local-rag-app) | Document retrieval and local LLM inference with LlamaIndex, Actian VectorAI DB, Ollama, and Phoenix observability. |
+| [AI Photo Search](https://github.com/Techwithpraisejames/ai-photo-search-) | Semantic image retrieval using CLIP, cached embeddings, and cosine similarity. |
+| [LangGraph News Agent](https://github.com/Techwithpraisejames/langgraph-tutorial-with-zenrows) | A stateful workflow for web scraping, retry logic, structured extraction, and LLM-generated news briefings. |
+| [Web-to-Graph Pipeline](https://github.com/Techwithpraisejames/web-to-graph-pipeline) | Two approaches to transforming web data into Neo4j knowledge graphs for retrieval-augmented generation. |
+| [Self-Correcting Coding Agent](https://github.com/Techwithpraisejames/self-improving-coding-agent) | An experimental agent that generates Python code, evaluates it against tests, and retries using failure feedback. |
 
-**AI/ML:** LLMs, RAG, Vector Databases, AI Agents, MLOps
+## Developer education and technical writing
 
-## Featured Projects
+- **Tech with Praise James:** Practical AI and machine learning tutorials on [YouTube](https://www.youtube.com/@techwithpraisejames).
+- **AI From Scratch:** A beginner-friendly course connecting AI fundamentals to hands-on Python projects.
+- **Tech & Storytelling:** A newsletter about technical writing and the craft of explaining complex ideas.
+- **Technical publications:** Tutorials, engineering explainers, and technical research for developer-focused companies, including Zenrows and Actian. Explore my [portfolio](https://techwithpraisejames.vercel.app/) for my work.
 
-- **[LangGraph News Agent](https://github.com/Techwithpraisejames/langgraph-tutorial-with-zenrows)** — A news-processing agent that combines web scraping, structured extraction, and LLM summarization.
+My developer relations work also covers community engagement, technical content strategy, public speaking, and content distribution.
 
-- **[Language Detector](https://github.com/Techwithpraisejames/language-detector-app)** — A machine learning application for detecting languages from text.
+## Technical toolkit
 
-- **[Web-to-Graph Pipeline](https://github.com/Techwithpraisejames/web-to-graph-pipeline)** — A pipeline for building knowledge graphs from web data.
+| Area | Technologies |
+| --- | --- |
+| Programming and machine learning | Python, SQL, PyTorch, TensorFlow, scikit-learn |
+| AI applications | LangGraph, LangChain, LlamaIndex, OpenAI API, Ollama |
+| Retrieval and data | Vector databases, embeddings, Neo4j, semantic search |
+| Infrastructure and developer tools | Docker, Git, GitHub, Linux, REST APIs |
 
-## Beyond Code
+## Connect with me
 
-- Technical writing for developer-focused products
-- Developer education and content strategy
-- AI workflow automation
-- Technical storytelling and public speaking
-- Developer community engagement and content distribution
+I'm interested in AI engineering, developer advocacy, and technical education collaborations.
 
-## Connect With Me
-
-[Portfolio](https://techwithpraisejames.vercel.app/) |
-[LinkedIn](https://www.linkedin.com/in/praise-james-608b91284) |
-[YouTube](https://www.youtube.com/@techwithpraisejames)
-
-## GitHub Stats
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Techwithpraisejames&layout=compact)
+[Portfolio](https://techwithpraisejames.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/praise-james-608b91284) · [YouTube](https://www.youtube.com/@techwithpraisejames)
